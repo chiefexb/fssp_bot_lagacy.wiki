@@ -1,0 +1,2 @@
+==Установка с помощью pip==
+ pip3 install python-telegram-bot --upgrade
