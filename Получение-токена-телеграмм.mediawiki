@@ -1,4 +1,4 @@
-[https://github.com/chiefexb/fssp_telegram_bot/blob/master/wiki-files/1.png|alt=octocat]]
+[[https://github.com/chiefexb/fssp_telegram_bot/blob/master/wiki-files/1.png|alt=octocat]]
 [[https://github.com/chiefexb/fssp_telegram_bot/blob/master/wiki-files/2.png|alt=octocat]]
 [[https://github.com/chiefexb/fssp_telegram_bot/blob/master/wiki-files/3.png|alt=octocat]]
 [[https://github.com/chiefexb/fssp_telegram_bot/blob/master/wiki-files/4.png|alt=octocat]]
