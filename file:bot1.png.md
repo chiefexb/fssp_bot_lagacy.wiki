@@ -1,1 +1,0 @@
-http://alex-marts.ru/wp-content/uploads/2018/02/4.png
