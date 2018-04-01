@@ -14,6 +14,8 @@
 Далее в настройках внести FSSPTOKEN и TELETOKEN
 
 Подробнее о получение SSL сертификата и настройки хостинга напишу позже. 
-Если возникают вопросы задавайте в нашей группе телеграмм https://t.me/joinchat/E0sVfRGgVmPOTRPFh8myPQ
+Если возникают вопросы задавайте в нашей группе телеграмм 
+https://t.me/joinchat/E0sVfRGgVmPOTRPFh8myPQ
+[https://github.com/chiefexb/fssp_telegram_bot/blob/master/wiki-files/static_qr_code_without_logo.jpg]
 
  
