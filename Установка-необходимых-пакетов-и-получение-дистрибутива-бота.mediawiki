@@ -1,5 +1,19 @@
-===Установка с помощью pip===
+==Установка с помощью pip==
 
  pip3 install django --upgrade
  apt-get install libxml2 libxml2-dev libxslt1-dev python-dev
  pip3 install lxml json
+
+==Получение дистрибутива и настройка==
+ git clone https://github.com/chiefexb/fssp_telegram_bot
+далее
+ ./manage.py migrate
+ ./manage.py createsuperuser
+Войти в админку https://ВАШ-ДОМЕН.рф/admin
+
+Далее в настройках внести FSSPTOKEN и TELETOKEN
+
+Подробнее о получение SSL сертификата и настройки хостинга напишу позже. 
+Если возникают вопросы задавайте в нашей группе телеграмм https://t.me/joinchat/E0sVfRGgVmPOTRPFh8myPQ
+
+ 
