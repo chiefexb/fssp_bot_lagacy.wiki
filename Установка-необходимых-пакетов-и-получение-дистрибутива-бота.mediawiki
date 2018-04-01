@@ -1,7 +1,7 @@
 ==Установка с помощью pip==
-1
-1
-1
-1
+    pip3 install django --upgrade
+    apt-get install libxml2 libxml2-dev libxslt1-dev python-dev
+   pip3 install lxml json
+ 
 
   
